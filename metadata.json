@@ -1,0 +1,6 @@
+{
+  "name": "Saber 11 · Análisis Territorial Medellín",
+  "description": "Plataforma de presentación e integración con Google Colab para el Análisis y Predicción Territorial del Rendimiento en Saber 11 (Equipo 3, Medellín).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
